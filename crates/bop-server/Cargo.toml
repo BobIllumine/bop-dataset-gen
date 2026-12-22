@@ -22,7 +22,7 @@ bop-core = { path = "../bop-core" }
 bop-dataset = { path = "../bop-dataset" }
 bop-pipeline = { path = "../bop-pipeline", default-features = false }
 bop-run = { path = "../bop-run", default-features = false }
-exr = "=1.74.2"
+exr = "=1.74.3"
 futures = "0.3"
 image = { version = "=0.25.10", default-features = false, features = ["jpeg", "png"] }
 jsonwebtoken = { version = "11.1.0", default-features = false, features = ["aws_lc_rs"] }
@@ -37,7 +37,7 @@ tokio = { version = "1.53", features = ["rt-multi-thread", "macros", "signal", "
 toml = "1.1.4"
 tower-http = { version = "0.6.11", features = ["cors", "set-header"] }
 tracing = "=0.1.44"
-tracing-subscriber = { version = "=0.3.23", default-features = false, features = ["env-filter", "fmt", "json", "std"] }
+tracing-subscriber = { version = "=0.3.24", default-features = false, features = ["env-filter", "fmt", "json", "std"] }
 utoipa = "6.0.0"
 utoipa-axum = "0.3.0"
 uuid = { version = "1.24", features = ["v4"] }
